@@ -1,0 +1,8 @@
+EmployeeId,Name,ManagerId,Salary
+1,Alice,,300000
+2,Bob,1,200000
+3,Carol,1,210000
+4,Dave,2,120000
+5,Eve,2,100000
+6,Frank,5,80000
+7,Grace,6,60000
